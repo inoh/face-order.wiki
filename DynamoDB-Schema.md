@@ -1,6 +1,3 @@
-DynamoDB Schema
-===============
-
 ## Faces
 
 | 項目名 | 概要 | 例 |
